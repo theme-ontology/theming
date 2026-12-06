@@ -1330,21 +1330,6 @@ these gods were also worshiped by the Space Romans of planet 892-IV in tos2x14
 https://en.wikipedia.org/wiki/Roman_mythology
 
 
-android
-=======
-
-:: Description
-A robot designed to look and act like a human.
-
-:: Parents
-artificial being
-humanoid robot
-
-:: References
-https://en.wikipedia.org/wiki/Android_(robot)
-http://www.sf-encyclopedia.com/entry/androids
-
-
 android clone of a person
 =========================
 
@@ -3146,36 +3131,6 @@ speculative experience
 
 :: References
 https://en.wikipedia.org/wiki/Conjoined_twins
-
-
-being that feeds on electricity
-===============================
-
-:: Description
-There is a being that somehow derives nourishment directly from electricity,
-perhaps by plugging themselves into an electrical socket.
-
-:: Parents
-biologically distinguished being
-
-:: Examples
-An eccentric, yellow-colored alien named Nick turned down a drumstick in favor
-of a 240V electric line in "The Boy Who Turned Yellow" (1972).
-
-
-being that feeds on the mind
-============================
-
-:: Description
-There is a life form that somehow derives nourishment from the minds of other
-beings. It may, for example, be said to feed on the emotions of others, or on
-some mystic quality associated with the mind (such as "the soul").
-
-:: Parents
-biologically distinguished being
-
-:: Aliases
-emotion eating being
 
 
 being wiped out by more powerful aliens
@@ -7398,25 +7353,6 @@ Vina was horribly disfigured in a crash landing on the planet Talos IV in
 tos0x01 "The Cage".
 
 
-coping with being eclipsed by a family member
-=============================================
-
-:: Description
-A character feels diminished because of a family member's success at something
-in particular, and must come to terms with this.
-
-:: Parents
-coping with a family issue
-
-:: Examples
-In talesoftheunexpected9x02 "The Colonels Lady", George, who had had a
-distinguished career in the military, resented his wife's sudden and smashing
-success as a poetry writer.
-
-:: Aliases
-coping with being surpassed by one's child
-
-
 coping with being famous
 ========================
 
@@ -8573,7 +8509,6 @@ crackpot theory
 
 :: References
 https://en.wikipedia.org/wiki/Counter-Earth
-http://www.sf-encyclopedia.com/entry/counter-earth
 
 
 courage
@@ -13949,17 +13884,6 @@ another day).
 
 :: Parents
 personal practical dilemma
-
-
-fighting evil with evil
-=======================
-
-:: Description
-A character contemplates whether to use evil means, such as extra-judicial
-murder, in order to fight other evils, such as crime.
-
-:: Parents
-personal ethical dilemma
 
 
 fighting one's inner demons
@@ -21524,6 +21448,7 @@ beings.
 
 :: Parents
 parasitic being
+life force
 
 
 life force transfer
@@ -21536,6 +21461,7 @@ person to another.
 
 :: Parents
 speculative effect
+life force
 
 :: Examples
 Taurean women put life force draining headbands on men in tas1x04 "The Lorelei
@@ -25259,19 +25185,6 @@ story "The Ghost of Sorworth Place" (1972).
 
 :: References
 https://en.wikipedia.org/wiki/Necrophilia
-
-
-neglectful parent
-=================
-
-:: Description
-A parent neglects to spend time with their child to a conspicuous extent.
-
-:: Parents
-human parenting
-
-:: References
-https://en.wikipedia.org/wiki/Child_neglect
 
 
 negotiating deadlock
@@ -35998,7 +35911,7 @@ which others perished.
 
 :: Parents
 human mental condition
-remorse
+beating one's self up
 
 :: References
 https://en.wikipedia.org/wiki/Survivor_guilt
