@@ -137,6 +137,11 @@ some relatively normal category of people. If the focus of the story is, for
 example, a heroic figure doing something heroic then the social setting in
 which it takes place may likely be a Minor theme, if a theme at all.
 
+These themes are for stories that look back on a time already past. Do not use
+them for a story set less than one or a few decades before it was made: such a
+story shows its own present day, not history. A possible exception is a story
+of one of the world wars made during or shortly after that war.
+
 :: References
 https://en.wikipedia.org/wiki/List_of_time_periods#General_periods
 https://en.wikipedia.org/wiki/Universal_history
@@ -197,14 +202,18 @@ human life in post-war times
 
 :: Description
 We see a reasonable idea of what ordinary human life might have been like for
-some category of people somewhere in the world after the Second World War,
-i.e., after 1945.
+some category of people somewhere in the world between the end of the Second
+World War and the end of the Cold War.
 
 Typical characteristics include references to World War II as being in the
 past.
 
 :: Parents
 human life in history
+
+:: Notes
+This is roughly taken as 1945 CE to 1989 CE but varies slightly depending on
+location. It is not meant to include modern times.
 
 :: References
 https://en.wikipedia.org/wiki/Contemporary_history
@@ -277,6 +286,52 @@ https://en.wikipedia.org/wiki/Ming_dynasty
 https://en.wikipedia.org/wiki/Qing_dynasty
 
 
+life in early modern Japan
+==========================
+
+:: Description
+We are shown a reasonably sincere idea of what life might have been like for
+some category of people living in Japan under the Tokugawa shogunate, i.e., in
+or around the years 1600 to 1868.
+
+:: Parents
+human life in early modern times
+human life in historical Asia
+
+:: Notes
+The Edo period runs a century past the usual end of early modern times, but
+Japan remained closed and pre-industrial throughout, so the whole period is
+kept in one theme.
+
+:: Examples
+In "Red Beard" (1965), we saw the doctors and destitute patients of a public
+clinic in Edo in the early 19th century.
+
+:: References
+https://en.wikipedia.org/wiki/Edo_period
+
+
+life in early modern South America
+==================================
+
+:: Description
+We are shown a reasonably sincere idea of what life might have been like for
+some category of people living in South America in and around 1450 to 1750,
+i.e., around the time of the European conquest and the colonial rule that
+followed it.
+
+:: Parents
+human life in early modern times
+human life in historical South America
+
+:: Examples
+In "Aguirre, the Wrath of God" (1972), we followed a Spanish expedition down
+the Amazon in 1560.
+
+:: References
+https://en.wikipedia.org/wiki/Spanish_colonization_of_the_Americas
+
+
 life in Jim Crow era America
 ============================
 
@@ -286,8 +341,7 @@ people in America (especially the South) during the time when Jim Crow laws
 mandated various kinds of racial segregation, i.e., roughly 1877 to 1954.
 
 :: Parents
-human life in late modern times
-human life in historical North America
+life in late modern America
 
 :: Examples
 In "Daughters of the Dust" (1991), we saw the lives of an extended black
@@ -295,6 +349,26 @@ family on a former slave plantation island off the coast of Georgia in 1902.
 
 :: References
 https://en.wikipedia.org/wiki/Jim_Crow_laws
+
+
+life in late modern America
+===========================
+
+:: Description
+We are shown a reasonable idea of what life might have been like for some
+category of people living in the USA, or the colonies that preceded it, in and
+around 1750 to 1945.
+
+:: Parents
+human life in late modern times
+human life in historical North America
+
+:: Examples
+In "Gone with the Wind" (1939), we saw the lives of planters, their families,
+and their slaves in Georgia before, during, and after the American Civil War.
+
+:: References
+https://en.wikipedia.org/wiki/History_of_the_United_States
 
 
 life in late modern Britain
@@ -398,6 +472,44 @@ It is described what life might have been in Italy in and around 1750 to
 life in late modern Europe
 
 
+life in late modern Russia
+==========================
+
+:: Description
+We are shown a reasonably sincere idea of what life might have been like for
+some category of people living in the Russian Empire from around 1750 until
+the founding of the Soviet Union in 1922.
+
+:: Parents
+life in late modern Europe
+human life in historical Asia
+
+:: Examples
+In "Battleship Potemkin" (1925), we saw the sailors of the Imperial Russian
+navy and the townspeople of Odessa in 1905.
+
+:: References
+https://en.wikipedia.org/wiki/Russian_Empire
+
+
+life in medieval Britain
+========================
+
+:: Description
+We are shown a reasonably sincere idea of what life might have been like for
+some category of people living in Britain between years AD 500 and AD 1450.
+
+:: Parents
+life in medieval Europe
+
+:: Examples
+In "The Adventures of Robin Hood" (1938), we saw an idea of life in England in
+the 1190s.
+
+:: References
+https://en.wikipedia.org/wiki/Britain_in_the_Middle_Ages
+
+
 life in medieval Europe
 =======================
 
@@ -415,6 +527,27 @@ to find his homeland ravaged by plague.
 
 :: References
 https://en.wikipedia.org/wiki/Middle_Ages
+
+
+life in medieval Japan
+======================
+
+:: Description
+We are shown a reasonably sincere idea of what life might have been like for
+some category of people living in Japan from around the Heian period until the
+end of the age of warring states, i.e., in or around the years 794 to 1600.
+
+:: Parents
+human life in medieval times
+human life in historical Asia
+
+:: Examples
+In "Seven Samurai" (1954), we saw the farmers of a mountain village and some
+masterless samurai in the Japan of 1586.
+
+:: References
+https://en.wikipedia.org/wiki/Heian_period
+https://en.wikipedia.org/wiki/Feudal_Japan
 
 
 life in medieval Russia
@@ -440,8 +573,8 @@ life in post-war America
 ========================
 
 :: Description
-We are shown what life might have been like for various people in USA after
-World War II.
+We are shown what life might have been like for various people in USA in and
+around 1945 to 1989, i.e., between World War II and the end of the Cold War.
 
 :: Parents
 human life in historical North America
@@ -456,7 +589,8 @@ life in post-war Europe
 
 :: Description
 We are shown what life might have been like for various people somewhere in
-Europe after World War II.
+Europe in and around 1945 to 1989, i.e., between World War II and the end of
+the Cold War.
 
 :: Parents
 human life in historical Europe
@@ -469,8 +603,8 @@ life in post-war inner city America
 :: Description
 We are shown an idea of what ordinary life might have been for some category
 of people living in lower-income residential districts in the downtown or city
-center of a large city in and around the United States of America after World
-War II.
+center of a large city in and around the United States of America between
+World War II and the end of the Cold War, i.e., roughly 1945 to 1989.
 
 :: Parents
 life in post-war America
@@ -492,8 +626,7 @@ We are shown what life might have been like for people in USA in and around
 the time when they declared independence from England, i.e., 1765 to 1783.
 
 :: Parents
-human life in late modern times
-human life in historical North America
+life in late modern America
 
 :: References
 https://en.wikipedia.org/wiki/18th_century_in_the_United_States
@@ -509,8 +642,7 @@ revolutionary frontier expansion, roughly 1783-1912, the times popularly
 associated with Cowboys and Indians.
 
 :: Parents
-human life in historical North America
-human life in late modern times
+life in late modern America
 
 :: References
 https://en.wikipedia.org/wiki/American_frontier
