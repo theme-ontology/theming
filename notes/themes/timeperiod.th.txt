@@ -25,7 +25,7 @@ human life in early modern times
 :: Description
 We see a reasonable idea of what ordinary human life might have been like for
 some category of people somewhere in the world around the Age of Discovery and
-the Renaissance in Europe but before the the Industrial revolution.
+the Renaissance in Europe but before the Industrial Revolution.
 
 Typical characteristics include long distance sea faring in wooden vessels
 relying on the winds for locomotion.
@@ -76,17 +76,6 @@ some category of people somewhere in Australia in the past.
 
 :: Parents
 human life in history
-
-
-human life in historical Britain
-================================
-
-:: Description
-We see a reasonable idea of what ordinary human life might have been like for
-some category of people somewhere in Britain in the past.
-
-:: Parents
-human life in historical Europe
 
 
 human life in historical Europe
@@ -191,7 +180,7 @@ first in the Age of Discovery.
 human life in history
 
 :: Notes
-This is roughly taken as 500 BC to 1450 CE but varies slightly depending on
+This is roughly taken as 500 CE to 1450 CE but varies slightly depending on
 location. The European Middle Ages have been defined as starting with the fall
 of the Roman Empire in the 5th century and ending with the fall of
 Constantinople in 1453.
@@ -218,7 +207,7 @@ past.
 human life in history
 
 :: References
-https://en.wikipedia.org/wiki/History_of_the_world#Late_modern_period
+https://en.wikipedia.org/wiki/Contemporary_history
 
 
 human life in pre-historical times
@@ -250,7 +239,7 @@ life in Ancient Rome
 ====================
 
 :: Description
-It is shown what life might have been like in world of Ancient Rome.
+It is shown what life might have been like in the world of Ancient Rome.
 
 :: Parents
 life in the ancient Greco-Roman world
@@ -259,12 +248,41 @@ life in the ancient Greco-Roman world
 https://en.wikipedia.org/wiki/Culture_of_ancient_Rome
 
 
-life in Crow law era America
+life in early modern Europe
+===========================
+
+:: Description
+It is described what life might have been like somewhere in Europe around
+1450-1750, i.e., before industrialization.
+
+:: Parents
+human life in early modern times
+human life in historical Europe
+
+
+life in early modern imperial China
+===================================
+
+:: Description
+It is described what life might have been in the area of the world controlled
+by the Ming dynasty, or by the Qing dynasty in its first century, i.e., in or
+around the years 1368 to 1750 AD.
+
+:: Parents
+human life in historical Asia
+human life in early modern times
+
+:: References
+https://en.wikipedia.org/wiki/Ming_dynasty
+https://en.wikipedia.org/wiki/Qing_dynasty
+
+
+life in Jim Crow era America
 ============================
 
 :: Description
 We are shown a reasonable idea of what life might have been like for ordinary
-people in American (especially the South) during the time when Jim Crow laws
+people in America (especially the South) during the time when Jim Crow laws
 mandated various kinds of racial segregation, i.e., roughly 1877 to 1954.
 
 :: Parents
@@ -277,56 +295,6 @@ family on a former slave plantation island off the coast of Georgia in 1902.
 
 :: References
 https://en.wikipedia.org/wiki/Jim_Crow_laws
-
-
-life in early modern Europe
-===========================
-
-:: Description
-It is described what life might have been like somewhere in Europe around
-1500-1800, i.e., before industrialization.
-
-:: Parents
-human life in early modern times
-human life in historical Europe
-
-
-life in inner city America
-==========================
-
-:: Description
-We are shown an idea of what ordinary life might have been for some category
-of people living in lower-income residential districts in the downtown or city
-center of a large city in and around the United States of America.
-
-:: Parents
-human life in post-war times
-human life in historical North America
-
-:: Examples
-In "Do the Right Thing" (1989), we saw everyday life for a motley collection
-of mostly poor people in the borough of Brooklyn, New York City.
-
-:: References
-https://en.wikipedia.org/wiki/Inner_city
-https://en.wikipedia.org/wiki/Ghetto#United_States
-
-
-life in late imperial China
-===========================
-
-:: Description
-It is described what life might have been in the area of the world controlled
-by the Ming, or Qing dynasty of China in or around the years 1368 to 1912 AD.
-
-:: Parents
-human life in historical Asia
-human life in early modern times
-
-:: References
-https://en.wikipedia.org/wiki/History_of_opium_in_China
-https://en.wikipedia.org/wiki/First_Opium_War
-https://en.wikipedia.org/wiki/Second_Opium_War
 
 
 life in late modern Britain
@@ -344,7 +312,7 @@ life in late modern Europe
 ==========================
 
 :: Description
-It is described what life might have been like in Europe in and around 1800 to
+It is described what life might have been like in Europe in and around 1750 to
 1945.
 
 :: Parents
@@ -359,7 +327,7 @@ life in late modern France
 ==========================
 
 :: Description
-It is described what life might have been in France in and around 1800 to
+It is described what life might have been in France in and around 1750 to
 1945.
 
 :: Parents
@@ -370,7 +338,7 @@ life in late modern Germany
 ===========================
 
 :: Description
-It is described what life might have been in Germany in and around 1800 to
+It is described what life might have been in Germany in and around 1750 to
 1945.
 
 :: Parents
@@ -378,6 +346,25 @@ life in late modern Europe
 
 :: References
 https://en.wikipedia.org/wiki/Unification_of_Germany
+
+
+life in late modern imperial China
+==================================
+
+:: Description
+It is described what life might have been in the area of the world controlled
+by the Qing dynasty of China in its later days, i.e., in or around the years
+1750 to 1912 AD.
+
+:: Parents
+human life in historical Asia
+human life in late modern times
+
+:: References
+https://en.wikipedia.org/wiki/Qing_dynasty
+https://en.wikipedia.org/wiki/History_of_opium_in_China
+https://en.wikipedia.org/wiki/First_Opium_War
+https://en.wikipedia.org/wiki/Second_Opium_War
 
 
 life in late modern India
@@ -390,7 +377,6 @@ British colonial rule, roughly between the years 1750 and 1947.
 
 :: Parents
 human life in late modern times
-human life in historical Britain
 human life in historical Asia
 
 :: Examples
@@ -405,7 +391,8 @@ life in late modern Italy
 =========================
 
 :: Description
-The everyday life of people in this era and region of the world are depicted.
+It is described what life might have been in Italy in and around 1750 to
+1945.
 
 :: Parents
 life in late modern Europe
@@ -416,7 +403,7 @@ life in medieval Europe
 
 :: Description
 We are shown a reasonably sincere idea of what life might have been like for
-some category of people living in Europe between years AD 500 and AD 1500.
+some category of people living in Europe between years AD 500 and AD 1450.
 
 :: Parents
 human life in medieval times
@@ -438,7 +425,7 @@ We are shown an idea of what life might have been like in Russia during or
 around its Medieval era, ca. 980–1584.
 
 :: Parents
-human life in medieval times
+life in medieval Europe
 human life in historical Asia
 
 :: Examples
@@ -476,6 +463,27 @@ human life in historical Europe
 human life in post-war times
 
 
+life in post-war inner city America
+===================================
+
+:: Description
+We are shown an idea of what ordinary life might have been for some category
+of people living in lower-income residential districts in the downtown or city
+center of a large city in and around the United States of America after World
+War II.
+
+:: Parents
+life in post-war America
+
+:: Examples
+In "Do the Right Thing" (1989), we saw everyday life for a motley collection
+of mostly poor people in the borough of Brooklyn, New York City.
+
+:: References
+https://en.wikipedia.org/wiki/Inner_city
+https://en.wikipedia.org/wiki/Ghetto#United_States
+
+
 life in revolution era America
 ==============================
 
@@ -484,7 +492,7 @@ We are shown what life might have been like for people in USA in and around
 the time when they declared independence from England, i.e., 1765 to 1783.
 
 :: Parents
-human life in early modern times
+human life in late modern times
 human life in historical North America
 
 :: References
@@ -513,7 +521,8 @@ life in the ancient Greco-Roman world
 
 :: Description
 It is described what life might have been like in the area of the world
-controlled by Rome or Greece in or around the centuries 8 BC to 5 AD.
+controlled by Rome or Greece in or around the 8th century BC to the 5th
+century AD.
 
 :: Parents
 human life in ancient times
@@ -521,6 +530,26 @@ human life in historical Europe
 
 :: References
 https://en.wikipedia.org/wiki/Greco-Roman_world
+
+
+life in the early Soviet Union
+==============================
+
+:: Description
+We are shown an idea of what more-or-less normal life might have been like in
+the USSR from its founding until the end of the Second World War, i.e.,
+between 1922 and 1945.
+
+:: Parents
+life in late modern Europe
+human life in historical Asia
+
+:: Examples
+In "Ninotchka" (1939), a Soviet envoy spoke of the life of common people in
+Russia after the revolution, and part of the story was set in Moscow.
+
+:: References
+https://en.wikipedia.org/wiki/History_of_the_Soviet_Union_(1927%E2%80%931953)
 
 
 life in the Napoleonic era
@@ -531,8 +560,7 @@ We are shown an idea of what life might have been like in Western Europe
 during or around the days of Napoleon Bonaparte, 1799-1815.
 
 :: Parents
-human life in historical Europe
-human life in late modern times
+life in late modern Europe
 
 :: Examples
 In "Barry Lyndon" (1975), we saw images of life military, aristocratic, and
@@ -542,22 +570,24 @@ common in various places in Western Europe during the Napoleonic wars.
 https://en.wikipedia.org/wiki/Napoleonic_era
 
 
-life in the Soviet Union
-========================
+life in the post-war Soviet Union
+=================================
 
 :: Description
 We are shown an idea of what more-or-less normal life might have been like in
-the USSR while it existed, i.e., between 1922 and 1991.
+the USSR from the end of the Second World War until its dissolution, i.e.,
+between 1945 and 1991.
 
 :: Parents
+life in post-war Europe
 human life in historical Asia
-human life in historical Europe
-human life in late modern times
-human life in post-war times
 
 :: Examples
 In tz1985e1x21b "Red Snow", we saw some people living in a dreary arctic
 Gulag-like settlement of Soviet design.
+
+:: References
+https://en.wikipedia.org/wiki/History_of_the_Soviet_Union
 
 
 life in Victorian Britain
