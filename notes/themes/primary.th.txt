@@ -1334,7 +1334,8 @@ android
 =======
 
 :: Description
-A robot designed to look and act like a human.
+There is a robot designed to look and act like a human. Typically this means
+it has some sort of soft skin and dynamic facial expressions.
 
 :: Parents
 artificial being
@@ -1342,7 +1343,6 @@ humanoid robot
 
 :: References
 https://en.wikipedia.org/wiki/Android_(robot)
-http://www.sf-encyclopedia.com/entry/androids
 
 
 android clone of a person
@@ -3156,11 +3156,22 @@ There is a being that somehow derives nourishment directly from electricity,
 perhaps by plugging themselves into an electrical socket.
 
 :: Parents
-biologically distinguished being
+being that feeds on something intangible
 
 :: Examples
 An eccentric, yellow-colored alien named Nick turned down a drumstick in favor
 of a 240V electric line in "The Boy Who Turned Yellow" (1972).
+
+
+being that feeds on something intangible
+========================================
+
+:: Description
+There is a being that somehow derives nourishment directly from something like
+radiation, electricity, spirit, etc.
+
+:: Parents
+biologically distinguished being
 
 
 being that feeds on the mind
@@ -3172,7 +3183,7 @@ beings. It may, for example, be said to feed on the emotions of others, or on
 some mystic quality associated with the mind (such as "the soul").
 
 :: Parents
-biologically distinguished being
+being that feeds on something intangible
 
 :: Aliases
 emotion eating being
@@ -4822,6 +4833,26 @@ human childhood
 
 :: References
 https://en.wikipedia.org/wiki/Street_children
+
+
+child neglect
+=============
+
+:: Description
+Child neglect is an act of caregivers (e.g., parents) that results in
+depriving a child of their basic needs, such as the failure to provide
+adequate nutrition, supervision, health care, clothing, or housing, as well as
+other physical, emotional, social, educational, and safety needs. Such a
+circumstance is featured in the story.
+
+:: Parents
+human parenting
+
+:: References
+https://en.wikipedia.org/wiki/Child_neglect
+
+:: Aliases
+child neglect
 
 
 child power
@@ -7398,23 +7429,21 @@ Vina was horribly disfigured in a crash landing on the planet Talos IV in
 tos0x01 "The Cage".
 
 
-coping with being eclipsed by a family member
-=============================================
+coping with being eclipsed by someone
+=====================================
 
 :: Description
-A character feels diminished because of a family member's success at something
-in particular, and must come to terms with this.
+A character feels diminished because of another character's success at
+something in particular, and must come to terms with this. For example, a man
+might resent being eclipsed by their son, their spouse, or some upstart rival.
 
 :: Parents
-coping with a family issue
+coping with life issues
 
 :: Examples
 In talesoftheunexpected9x02 "The Colonels Lady", George, who had had a
 distinguished career in the military, resented his wife's sudden and smashing
 success as a poetry writer.
-
-:: Aliases
-coping with being surpassed by one's child
 
 
 coping with being famous
@@ -8573,7 +8602,6 @@ crackpot theory
 
 :: References
 https://en.wikipedia.org/wiki/Counter-Earth
-http://www.sf-encyclopedia.com/entry/counter-earth
 
 
 courage
@@ -12991,6 +13019,19 @@ over some material family matter, for example family honor.
 family affairs
 
 
+family falling apart
+====================
+
+:: Description
+A stable family, for one reason or another, becomes dysfunctional.
+
+:: Parents
+family affairs
+
+:: References
+https://en.wikipedia.org/wiki/Dysfunctional_family
+
+
 family financial problem
 ========================
 
@@ -13951,17 +13992,6 @@ another day).
 personal practical dilemma
 
 
-fighting evil with evil
-=======================
-
-:: Description
-A character contemplates whether to use evil means, such as extra-judicial
-murder, in order to fight other evils, such as crime.
-
-:: Parents
-personal ethical dilemma
-
-
 fighting one's inner demons
 ===========================
 
@@ -14167,6 +14197,21 @@ coworkers.
 
 :: Parents
 humans at work
+
+
+Flat Earth
+==========
+
+:: Description
+Flat Earth is an archaic and scientifically disproven conception of the
+Earth's shape as a plane or disk. This idea is featured in the story.
+
+:: Parents
+crackpot theory
+superseded scientific theory
+
+:: References
+https://en.wikipedia.org/wiki/Flat_Earth
 
 
 flat-panel display
@@ -21524,6 +21569,7 @@ beings.
 
 :: Parents
 parasitic being
+life force
 
 
 life force transfer
@@ -21536,6 +21582,7 @@ person to another.
 
 :: Parents
 speculative effect
+life force
 
 :: Examples
 Taurean women put life force draining headbands on men in tas1x04 "The Lorelei
@@ -25259,19 +25306,6 @@ story "The Ghost of Sorworth Place" (1972).
 
 :: References
 https://en.wikipedia.org/wiki/Necrophilia
-
-
-neglectful parent
-=================
-
-:: Description
-A parent neglects to spend time with their child to a conspicuous extent.
-
-:: Parents
-human parenting
-
-:: References
-https://en.wikipedia.org/wiki/Child_neglect
 
 
 negotiating deadlock
@@ -35998,7 +36032,7 @@ which others perished.
 
 :: Parents
 human mental condition
-remorse
+beating one's self up
 
 :: References
 https://en.wikipedia.org/wiki/Survivor_guilt
@@ -41137,6 +41171,22 @@ in tng4x16 "Galaxy's Child".
 
 :: References
 https://en.wikipedia.org/wiki/Unrequited_love
+
+
+upbringing by machines
+======================
+
+:: Description
+A human is raised mostly, or exclusively, by intelligent machines such as
+robots or androids.
+
+:: Parents
+human childhood
+artificial intelligence
+
+:: Notes
+In cases where the machines in question are, for all intents and purposes,
+indistinguishable from humans, this theme generally does not apply.
 
 
 uptight character vs. laid back character
