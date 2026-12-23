@@ -2699,6 +2699,20 @@ form of government
 https://en.wikipedia.org/wiki/Authoritarianism
 
 
+autistic savant
+===============
+
+:: Description
+A character demonstrates exceptional aptitude in one domain, such as art or
+mathematics, but with some form of social or intellectual impairment.
+
+:: Parents
+human mental condition
+
+:: References
+https://en.wikipedia.org/wiki/Savant_syndrome
+
+
 automatic surgery machine
 =========================
 
@@ -4366,6 +4380,27 @@ human health condition
 https://en.wikipedia.org/wiki/Elderly_care
 
 
+caring for someone with special needs
+=====================================
+
+:: Description
+A character struggles with caring for someone, perhaps their own child, who
+needs assistance for a disability that may be medical, mental, or
+psychological. This may, for example, be a learning disability, attention
+deficit disorder, or autism.
+
+:: Parents
+human challenge in life
+coping with a disability
+
+:: References
+https://en.wikipedia.org/wiki/Special_needs
+https://en.wikipedia.org/wiki/Mental_disorder
+https://en.wikipedia.org/wiki/Learning_disability
+https://en.wikipedia.org/wiki/Attention_deficit_hyperactivity_disorder
+https://en.wikipedia.org/wiki/Autism
+
+
 carpe diem
 ==========
 
@@ -4618,6 +4653,17 @@ In tz1959e4x08 "Miniature", Charley kept looking into a museum doll house and
 finding it alive with activity that no one else perceived. After long pining
 for this world, he is suddenly transported into it himself and becomes one of
 its actors.
+
+
+character undergoes a transformational experience
+=================================================
+
+:: Description
+An individual goes through some adversity which results in them having a
+fundamental change of character.
+
+:: Parents
+character metamorphosis
 
 
 charitable organization
@@ -14470,6 +14516,7 @@ A contraption used to produce any of a vast library of tasty meals and foods.
 
 :: Parents
 matter manipulating technology
+synthetic food
 
 :: References
 https://en.wikipedia.org/wiki/Replicator_(Star_Trek)
@@ -14776,6 +14823,16 @@ crime against justice
 
 :: References
 https://en.wikipedia.org/wiki/Frameup
+
+
+fraternal love
+==============
+
+:: Description
+The love of brother for brother is featured.
+
+:: Parents
+familial love
 
 
 fratricide
@@ -26746,57 +26803,6 @@ A parent shows pride in their offspring.
 :: Parents
 human parenting
 pride in one's family
-
-
-parenting a child with special needs
-====================================
-
-:: Description
-A character struggles with bringing up a child who needs assistance for
-disabilities that may be medical, mental, or psychological (e.g. a learning
-disability, attention deficit disorder, autism.).
-
-:: Parents
-human parenting
-
-:: References
-https://en.wikipedia.org/wiki/Special_needs
-https://en.wikipedia.org/wiki/Mental_disorder
-https://en.wikipedia.org/wiki/Learning_disability
-https://en.wikipedia.org/wiki/Attention_deficit_hyperactivity_disorder
-https://en.wikipedia.org/wiki/Autism
-
-
-parenting a mentally disabled child
-===================================
-
-:: Description
-The struggle of a parent to raise a child that has a significant mental
-disability of some sort, is featured. For example, a learning disability,
-attention deficit disorder, autism, etc.
-
-:: Parents
-parenting a child with special needs
-
-:: References
-https://en.wikipedia.org/wiki/Mental_disorder
-https://en.wikipedia.org/wiki/Learning_disability
-https://en.wikipedia.org/wiki/Attention_deficit_hyperactivity_disorder
-https://en.wikipedia.org/wiki/Autism
-
-
-parenting a physically disabled child
-=====================================
-
-:: Description
-The struggle of a parent to raise a child that has a significant physical
-disability of some sort, is featured.
-
-:: Parents
-parenting a child with special needs
-
-:: References
-https://en.wikipedia.org/wiki/Physical_disability
 
 
 parody on life in academia
